@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/car-service-planner/static/css/main.e6c13ad2.css",
+    "main.js": "/car-service-planner/static/js/main.bf96dcec.js",
+    "static/js/453.dc2ef5cd.chunk.js": "/car-service-planner/static/js/453.dc2ef5cd.chunk.js",
+    "index.html": "/car-service-planner/index.html",
+    "main.e6c13ad2.css.map": "/car-service-planner/static/css/main.e6c13ad2.css.map",
+    "main.bf96dcec.js.map": "/car-service-planner/static/js/main.bf96dcec.js.map",
+    "453.dc2ef5cd.chunk.js.map": "/car-service-planner/static/js/453.dc2ef5cd.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.bf96dcec.js"
+  ]
+}
